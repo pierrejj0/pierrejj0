@@ -1,27 +1,28 @@
-# ¡Hola! Soy Jean Jiménez👋
+Hola, soy Jean Pierre Jiménez 👋
 
-* 🧑🏼‍💻 Soy estudiante de 4to nivel de **Ingeniería en Software** en UNEMI.
-* 🌱 Me apasiona el desarrollo tecnológico y la resolución de problemas complejos.
-* 💻valoro la organización y el trabajo en equipo, creyendo firmemente que la colaboración es la clave para la innovación en software.
+Estudiante de Ingeniería de Software en la Universidad Estatal de Milagro (UNEMI), Ecuador. Me enfoco en desarrollo backend, aplicaciones web con Django y bases de datos relacionales. Busco prácticas preprofesionales en desarrollo de software, backend, QA o análisis de datos.
 
----
-## 🛠️ Funcionalidades
-He estado aprendiendo y trabajando con estas herramientas:
+🚀 Proyecto destacado
 
-<p align="center">
-  <a href="https://www.python.org" target="_blank"> <img src="https://skillicons.dev/icons?i=py" alt="Python" /></a>
-  <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank"> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
-  <a href="https://www.mysql.com" target="_blank"> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a>
-  <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank"> <img src="https://skillicons.dev/icons?i=html" alt="HTML" /></a>
-  <a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank"> <img src="https://skillicons.dev/icons?i=css" alt="CSS" /></a>
-  <a href="https://github.com" target="_blank"> <img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-  <a href="https://git-scm.com" target="_blank"> <img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
-</p>
+Train Shop: tienda online para un emprendimiento real de implementos deportivos. Tiene catálogo, carrito, checkout con varios métodos de pago, seguimiento de pedidos y un probador virtual que recomienda la talla a partir de las medidas del cliente o de una foto, usando MediaPipe Pose directamente en el navegador.
 
----
+Python · Django · JavaScript · MediaPipe · desplegada en producción → ver demo
 
-### 📫 Contacto
+🛠️ Tecnologías
 
-* 📧 **Correo:** [pi.jean18.2006@gmail.com](mailto:pi.jean18.2006@gmail.com)
+Mostrar imagen
 
----
+Backend: Python, Django (POO, patrón MVT, ORM)
+Bases de datos: SQL Server y T-SQL (modelado, normalización, vistas, procedimientos almacenados, funciones y triggers), SQLite
+Frontend: HTML, CSS, JavaScript
+Herramientas: Git, GitHub, VS Code, PythonAnywhere
+📜 Certificaciones
+AWS Academy Cloud Foundations: Amazon Web Services · Verificar en Credly
+Taller Programación Agéntica para IA (40 h): WALC 2026, Universidad Técnica del Norte (becado)
+🌱 Aprendiendo ahora
+
+Pruebas unitarias en Django, integración de pasarelas de pago y buenas prácticas de rendimiento.
+
+📫 Contacto
+
+LinkedIn Email
