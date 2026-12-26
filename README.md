@@ -1,28 +1,88 @@
-Hola, soy Jean Pierre Jiménez 👋
+<!-- Terminal animada hecha a medida -->
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal animada de Jean Pierre Jiménez" />
+</p>
 
-Estudiante de Ingeniería de Software en la Universidad Estatal de Milagro (UNEMI), Ecuador. Me enfoco en desarrollo backend, aplicaciones web con Django y bases de datos relacionales. Busco prácticas preprofesionales en desarrollo de software, backend, QA o análisis de datos.
+<p align="center">
+  <a href="https://www.linkedin.com/in/jean-pierre-jimenez-baja%C3%B1a-3b704b456/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:pi.jean18.2006@gmail.com"><b>Email</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://trainshop.pythonanywhere.com"><b>Train Shop (demo)</b></a>
+  &nbsp;·&nbsp;
+  <b>Ecuador</b>
+</p>
 
-🚀 Proyecto destacado
+---
 
-Train Shop: tienda online para un emprendimiento real de implementos deportivos. Tiene catálogo, carrito, checkout con varios métodos de pago, seguimiento de pedidos y un probador virtual que recomienda la talla a partir de las medidas del cliente o de una foto, usando MediaPipe Pose directamente en el navegador.
+### `> cat sobre_mi.py`
 
-Python · Django · JavaScript · MediaPipe · desplegada en producción → ver demo
+```python
+class JeanPierre:
+    carrera   = "Ingeniería de Software · UNEMI"
+    enfoque   = ["Desarrollo backend", "Aplicaciones web", "Bases de datos"]
+    stack     = ["Python", "Django", "JavaScript", "SQL Server"]
+    proyecto  = "Train Shop: tienda online real, en producción"
+    buscando  = "Prácticas preprofesionales: desarrollo, backend, QA o datos"
 
-🛠️ Tecnologías
+    def filosofia(self):
+        return "Construir software que alguien de verdad use."
+```
 
-Mostrar imagen
+---
 
-Backend: Python, Django (POO, patrón MVT, ORM)
-Bases de datos: SQL Server y T-SQL (modelado, normalización, vistas, procedimientos almacenados, funciones y triggers), SQLite
-Frontend: HTML, CSS, JavaScript
-Herramientas: Git, GitHub, VS Code, PythonAnywhere
-📜 Certificaciones
-AWS Academy Cloud Foundations: Amazon Web Services · Verificar en Credly
-Taller Programación Agéntica para IA (40 h): WALC 2026, Universidad Técnica del Norte (becado)
-🌱 Aprendiendo ahora
+### `> stack --list`
 
-Pruebas unitarias en Django, integración de pasarelas de pago y buenas prácticas de rendimiento.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,django,js,html,css,git,github,vscode&theme=dark" alt="Python, Django, JavaScript, HTML, CSS, Git, GitHub, VS Code" />
+</p>
 
-📫 Contacto
+**Bases de datos:** SQL Server (modelado relacional, normalización, vistas, procedimientos almacenados, funciones y triggers)
+**Despliegue:** PythonAnywhere
 
-LinkedIn Email
+---
+
+### `> proyecto --principal`
+
+## Train Shop
+
+Tienda online para un **emprendimiento real** de implementos deportivos en Machala. La dueña la usa para mostrar y vender sus productos.
+
+**Lo que construí:**
+
+- Catálogo por categorías con buscador, colores y ficha de cada producto.
+- Carrito, checkout con varios métodos de pago y seguimiento de pedidos.
+- **Probador virtual** que recomienda la talla por medidas o con una foto, usando **MediaPipe Pose** en el navegador. La foto nunca sale del celular.
+- Panel de administración en español para que la dueña gestione todo sin saber programar.
+
+`Python` `Django` `JavaScript` `MediaPipe` · [Ver código](https://github.com/pierrejj0/trainshop) · [Ver demo](https://trainshop.pythonanywhere.com)
+
+---
+
+### `> proyectos --otros`
+
+| Proyecto | De qué se trata | Tecnologías |
+|---|---|---|
+| [**EVA**](https://github.com/Sshadowcitoo/EVA) | Proyecto colaborativo de la UNEMI: análisis visual de sobrantes de comida para ayudar a restaurantes a ajustar sus porciones. | Django · Django REST Framework · Visión por computadora |
+| [**CRUD de Empleados y Cargos**](https://github.com/pierrejj0/crud-empleado-cargos-vbc) | La misma app hecha dos veces: con vistas basadas en funciones y con vistas basadas en clases. | Python · Django |
+| [**Página Proyecto**](https://github.com/pierrejj0/Pagina-Proyecto) | Sitio web dinámico de varias páginas, mis bases en desarrollo web. | HTML · CSS · JavaScript |
+
+---
+
+### `> certificaciones`
+
+- **AWS Academy Cloud Foundations**, Amazon Web Services · [Verificar en Credly](https://www.credly.com/badges/2b53f950-855c-4673-b651-61d06b500908)
+- **Taller Programación Agéntica para IA (40 h)**, WALC 2026 · Universidad Técnica del Norte
+
+### `> aprendiendo --ahora`
+
+Pruebas unitarias en Django · Pasarelas de pago · Rendimiento en aplicaciones web
+
+---
+
+### `> contribuciones --animar`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pierrejj0/pierrejj0/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/pierrejj0/pierrejj0/output/github-snake.svg" alt="Serpiente comiéndose mis contribuciones" />
+</picture>
