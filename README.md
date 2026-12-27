@@ -37,7 +37,7 @@ class JeanPierre:
   <img src="https://skillicons.dev/icons?i=py,django,js,html,css,git,github,vscode&theme=dark" alt="Python, Django, JavaScript, HTML, CSS, Git, GitHub, VS Code" />
 </p>
 
-**Bases de datos:** SQL Server (modelado relacional, normalización, vistas, procedimientos almacenados, funciones y triggers)
+**Bases de datos:** SQL Server (modelado relacional, normalización, vistas, procedimientos almacenados, funciones y triggers)<br>
 **Despliegue:** PythonAnywhere
 
 ---
@@ -63,10 +63,11 @@ Tienda online para un **emprendimiento real** de implementos deportivos en Macha
 
 | Proyecto | De qué se trata | Tecnologías |
 |---|---|---|
+| [**Sistema de Ventas**](https://github.com/pierrejj0/PROYECTO_VENTAS) | Ventas, compras y facturación: clientes, proveedores, productos, IVA automático y exportación a PDF/Excel. | Python · Django |
 | [**EVA**](https://github.com/Sshadowcitoo/EVA) | Proyecto colaborativo de la UNEMI: análisis visual de sobrantes de comida para ayudar a restaurantes a ajustar sus porciones. | Django · Django REST Framework · Visión por computadora |
+| [**OBJECTRA**](https://github.com/Sshadowcitoo/OBJECTRA) | Proyecto colaborativo: detección y segmentación de objetos con cámara o imagen, con historial de capturas. | Django · PostgreSQL · YOLO11 |
+| [**Sistema de Permisos**](https://github.com/pierrejj0/Sistema_Permisos) | Proyecto grupal: gestión de permisos del personal en consola, con cálculo de descuentos. | Python (POO) · JSON |
 | [**CRUD de Empleados y Cargos**](https://github.com/pierrejj0/crud-empleado-cargos-vbc) | La misma app hecha dos veces: con vistas basadas en funciones y con vistas basadas en clases. | Python · Django |
-| [**Página Proyecto**](https://github.com/pierrejj0/Pagina-Proyecto) | Sitio web dinámico de varias páginas, mis bases en desarrollo web. | HTML · CSS · JavaScript |
-
 ---
 
 ### `> certificaciones`
